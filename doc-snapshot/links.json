@@ -1,0 +1,57 @@
+{
+ "root": "angular/google-adk-js",
+ "savedAt": "2026-12-10",
+ "pages": {
+  "/angular/google-adk-js/frontend-tools": [],
+  "/angular/google-adk-js/webmcp": [
+   "/angular/google-adk-js/frontend-tools"
+  ],
+  "/angular/google-adk-js": [
+   "/angular/google-adk-js/backend/copilot-runtime",
+   "/angular/google-adk-js/inspector",
+   "/angular/google-adk-js/intelligence/overview"
+  ],
+  "/angular/google-adk-js/generative-ui": [],
+  "/angular/google-adk-js/build-with-agents": [],
+  "/angular/google-adk-js/multi-agent/subagents": [
+   "/angular/google-adk-js/shared-state",
+   "/angular/google-adk-js/shared-state/streaming"
+  ],
+  "/angular/google-adk-js/community-frameworks": [],
+  "/angular/google-adk-js/prebuilt-components": [],
+  "/angular/google-adk-js/telemetry": [],
+  "/angular/google-adk-js/multimodal-attachments": [],
+  "/angular/google-adk-js/voice": [
+   "/angular/google-adk-js/voice"
+  ],
+  "/angular/google-adk-js/custom-look-and-feel/css": [],
+  "/angular/google-adk-js/custom-look-and-feel/headless-ui": [],
+  "/angular/google-adk-js/prebuilt-components/copilot-threads-drawer": [],
+  "/angular/google-adk-js/headless-threads": [],
+  "/angular/google-adk-js/generative-ui/tool-based": [],
+  "/angular/google-adk-js/generative-ui/tool-rendering": [],
+  "/angular/google-adk-js/shared-state": [],
+  "/angular/google-adk-js/generative-ui/a2ui": [],
+  "/angular/google-adk-js/custom-look-and-feel/slots": [],
+  "/angular/google-adk-js/shared-state/agent-readonly": [],
+  "/angular/google-adk-js/generative-ui/mcp-apps": [],
+  "/angular/google-adk-js/generative-ui/open-generative-ui": [],
+  "/angular/google-adk-js/human-in-the-loop": [],
+  "/angular/google-adk-js/human-in-the-loop/useInterrupt": [],
+  "/angular/google-adk-js/agent-app-context": [],
+  "/angular/google-adk-js/threads-import": [
+   "/angular/google-adk-js/headless-threads",
+   "/angular/google-adk-js/intelligence/quickstart",
+   "/angular/google-adk-js/intelligence/threads-explained",
+   "/angular/google-adk-js/prebuilt-components/copilot-threads-drawer"
+  ],
+  "/angular/google-adk-js/auth": [
+   "/angular/google-adk-js/backend/copilot-runtime",
+   "/angular/google-adk-js/backend/runtime-endpoints",
+   "/angular/google-adk-js/runtime-server-adapter"
+  ],
+  "/angular/google-adk-js/runtime-server-adapter": [
+   "/angular/google-adk-js/intelligence/quickstart"
+  ]
+ }
+}

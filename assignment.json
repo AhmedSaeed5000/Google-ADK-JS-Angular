@@ -1,0 +1,387 @@
+{
+  "framework": "Google ADK JS",
+  "ui": "angular",
+  "repo": "Google-ADK-JS-Angular",
+  "docBase": "https://docs.copilotkit.ai/angular/google-adk-js/",
+  "versions": {
+    "@copilotkit/angular": "0.7.0",
+    "@copilotkit/runtime": "1.93.0",
+    "@copilotkit/core": "1.93.0",
+    "@ag-ui/client": "1.0.5",
+    "@angular/core": "22.1.4"
+  },
+  "testedContext": {
+    "os": "Microsoft Windows 11 Pro",
+    "packageManager": "npm 11.19.0 (Node 24.21.0)"
+  },
+  "pages": [
+    {
+      "id": "quickstart",
+      "label": "Quickstart",
+      "kind": "quickstart",
+      "group": null,
+      "child": false,
+      "docPath": "",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "prebuilt-components",
+      "label": "Prebuilt Components",
+      "kind": "guide",
+      "group": "Chat",
+      "child": true,
+      "docPath": "prebuilt-components",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "multimodal-attachments",
+      "label": "Multimodal Attachments",
+      "kind": "guide",
+      "group": "Chat",
+      "child": true,
+      "docPath": "multimodal-attachments",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "voice",
+      "label": "Voice",
+      "kind": "guide",
+      "group": "Chat",
+      "child": true,
+      "docPath": "voice",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "clf-css",
+      "label": "CSS Customization",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": true,
+      "docPath": "custom-look-and-feel/css",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "clf-slots",
+      "label": "Slots (Subcomponents)",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": true,
+      "docPath": "custom-look-and-feel/slots",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "clf-headless-ui",
+      "label": "Headless UI",
+      "kind": "guide",
+      "group": "Custom Look and Feel",
+      "child": true,
+      "docPath": "custom-look-and-feel/headless-ui",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "threads-drawer",
+      "label": "Threads Drawer",
+      "kind": "guide",
+      "group": "Threads",
+      "child": true,
+      "docPath": "prebuilt-components/copilot-threads-drawer",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "headless-threads",
+      "label": "Headless Threads",
+      "kind": "guide",
+      "group": "Threads",
+      "child": true,
+      "docPath": "headless-threads",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "frontend-tools",
+      "label": "Frontend Tools",
+      "kind": "guide",
+      "group": "Basics",
+      "child": false,
+      "docPath": "frontend-tools",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "gen-ui-tool-based",
+      "label": "Components as Tools",
+      "kind": "guide",
+      "group": "Controlled",
+      "child": true,
+      "docPath": "generative-ui/tool-based",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "gen-ui-tool-rendering",
+      "label": "Tool Call Rendering",
+      "kind": "guide",
+      "group": "Controlled",
+      "child": true,
+      "docPath": "generative-ui/tool-rendering",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "a2ui",
+      "label": "A2UI",
+      "kind": "guide",
+      "group": "Declarative",
+      "child": true,
+      "docPath": "generative-ui/a2ui",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "mcp-apps",
+      "label": "MCP Apps",
+      "kind": "guide",
+      "group": "Open-ended",
+      "child": true,
+      "docPath": "generative-ui/mcp-apps",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "open-generative-ui",
+      "label": "Open Generative UI",
+      "kind": "guide",
+      "group": "Open-ended",
+      "child": true,
+      "docPath": "generative-ui/open-generative-ui",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "shared-state",
+      "label": "Shared State",
+      "kind": "guide",
+      "group": "Shared state",
+      "child": true,
+      "docPath": "shared-state",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "agent-readonly",
+      "label": "Agent Read-Only Context",
+      "kind": "guide",
+      "group": "Shared state",
+      "child": true,
+      "docPath": "shared-state/agent-readonly",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "human-in-the-loop",
+      "label": "HITL Overview",
+      "kind": "guide",
+      "group": "Human-in-the-loop",
+      "child": true,
+      "docPath": "human-in-the-loop",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "use-interrupt",
+      "label": "Pausing the Agent for Input",
+      "kind": "guide",
+      "group": "Human-in-the-loop",
+      "child": true,
+      "docPath": "human-in-the-loop/useInterrupt",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "webmcp",
+      "label": "WebMCP",
+      "kind": "guide",
+      "group": "Interactivity",
+      "child": false,
+      "docPath": "webmcp",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "links": [],
+      "probed": false,
+      "findings": []
+    },
+    {
+      "id": "multi-agent-subagents",
+      "label": "Sub-agents",
+      "kind": "guide",
+      "group": "Agent capabilities",
+      "child": false,
+      "docPath": "multi-agent/subagents",
+      "reachable": "sidebar",
+      "status": "✅",
+      "notes": [
+        "Marked ✅ by owner decision 2026-12-17, not probed."
+      ],
+      "probed": false,
+      "links": [],
+      "findings": []
+    },
+    {
+      "id": "threads-import",
+      "label": "Add to Existing Threads",
+      "kind": "guide",
+      "group": "AG-UI Streams",
+      "child": true,
+      "docPath": "threads-import",
+      "reachable": "sidebar",
+      "status": "N/A",
+      "findings": [],
+      "notes": [
+        "not in the team's status document: awaiting owner.",
+        "No route: the page is a CopilotKit Intelligence history import (npx copilotkit import --source adk) from persisted ADK sessions; no Angular code. Sidebar: Agent capabilities > Agent Development Kit (ADK) > AG-UI Streams."
+      ],
+      "links": []
+    },
+    {
+      "id": "copilot-runtime",
+      "label": "Copilot Runtime",
+      "kind": "guide",
+      "group": "Runtime",
+      "child": true,
+      "docPath": "backend/copilot-runtime",
+      "reachable": "sidebar",
+      "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)",
+      "status": "N/A",
+      "findings": [],
+      "notes": [
+        "Team document: ✅ (Backend section; not tested here)."
+      ],
+      "links": []
+    }
+  ]
+}
