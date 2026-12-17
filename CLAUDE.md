@@ -22,7 +22,7 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
   - **4660**: frontend (ng serve)
   - **4661**: ng serve for frontend-headless/ (Headless UI page only, if needed)
   - **8660**: Copilot Runtime with the in-process ADK JS agent (frontend/server.ts; doc port 8200 overridden by PORT)
-- Keys: `GOOGLE_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
+- Keys: `GOOGLE_API_KEY`, `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - Built from the google-adk/angular harness. ADK JS runs inside the Copilot Runtime process (`ADKJSAgent` from `@ag-ui/adk-js`), so there is no separate agent server and no backend/.
 - All pages marked ✅ by the owner's decision (2026-12-17), without probing.
 - Models run as published (Gemini, `GOOGLE_API_KEY`).
