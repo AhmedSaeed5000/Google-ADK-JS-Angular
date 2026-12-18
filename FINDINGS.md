@@ -17,3 +17,6 @@ None recorded (no probing).
 - **#3 Pausing the Agent for Input** ([page](https://docs.copilotkit.ai/angular/google-adk-js/human-in-the-loop/useInterrupt)): no ADK-side code emits the interrupt the page waits for.
 - Quickstart: prerequisites ask for an OpenAI key, the backend step uses Gemini (`GOOGLE_API_KEY`); runtime port 8200 overridden with `PORT=8660` (HARNESS).
 - Voice: the "Voice backend setup" (transcription) is a Next.js route from the generic page; ported to `server.ts` under `/voice`, needs an OpenAI key (`OPENAI_API_KEY`).
+- Tool Call Rendering: the `registerFrontendTool` handler fetches `/api/weather`, which the page never defines. ADDED: a fixed-text `/api/weather` in `server.ts`, proxied from ng serve (`proxy.conf.json`).
+- MCP Apps: the page shows only `provideMCPApps()` and never configures an MCP server on the runtime. ADDED: `mcpApps.servers` (Excalidraw, `https://mcp.excalidraw.com/mcp`) in `server.ts`.
+- Open Generative UI: the page shows only the browser's `openGenerativeUI` config; the runtime option `openGenerativeUI` that applies the middleware is never shown. ADDED in `server.ts`.

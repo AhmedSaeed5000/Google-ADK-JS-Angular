@@ -44,6 +44,20 @@ const runtime = new CopilotRuntime({
   // a2ui : enable a2ui middleware start
   a2ui: {},
   // a2ui : enable a2ui middleware end
+  // ADDED: Open Generative UI page shows only the browser's openGenerativeUI config; the runtime applies
+  // OpenGenerativeUIMiddleware only when CopilotRuntime has openGenerativeUI set, which the page never shows.
+  openGenerativeUI: true,
+  // ADDED: MCP Apps page shows only provideMCPApps() and says requests "travel through the selected
+  // AG-UI agent", but never configures an MCP server. The runtime's mcpApps option supplies one.
+  mcpApps: {
+    servers: [
+      {
+        type: "http",
+        url: process.env["MCP_SERVER_URL"] ?? "https://mcp.excalidraw.com/mcp",
+        serverId: "excalidraw", // stable id, so persisted MCP Apps survive a URL change
+      },
+    ],
+  },
 });
 // quickstart : copilot runtime end
 
@@ -96,6 +110,14 @@ createServer((req, res) => {
   if (req.url?.startsWith("/voice/")) {
     req.url = req.url.slice("/voice".length);
     voiceListener(req, res);
+    return;
+  }
+  // ADDED: Tool Call Rendering's handler fetches `/api/weather?city=...`, which the page never defines.
+  // A fixed weather line stands in for the reader's own weather API; ng serve proxies /api/weather here (proxy.conf.json).
+  if (req.url?.startsWith("/api/weather")) {
+    const city = new URL(req.url, "http://localhost").searchParams.get("city") ?? "Unknown";
+    res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8", "Access-Control-Allow-Origin": "*" });
+    res.end(`${city}: 18°C, partly cloudy, wind 12 km/h`);
     return;
   }
   copilotListener(req, res);

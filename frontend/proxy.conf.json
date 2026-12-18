@@ -1,0 +1,6 @@
+{
+  "/api/weather": {
+    "target": "http://localhost:8660",
+    "secure": false
+  }
+}
