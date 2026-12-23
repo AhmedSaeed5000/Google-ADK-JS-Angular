@@ -1,5 +1,5 @@
 import { Routes } from '@angular/router';
-import { CopilotKit } from '@copilotkit/angular'; // HARNESS: route-level CopilotKit instances (see a2ui/demo)
+import { CopilotKit, CopilotkitAgentFactory, provideCopilotKit } from '@copilotkit/angular'; // HARNESS: route-level CopilotKit instances (see a2ui/demo)
 
 import { AppChrome } from './components/app-chrome';
 import { appConfig as mcpAppsConfig } from './features/mcp-apps/app.config'; // HARNESS: MCP Apps page provider, route-scoped
@@ -35,7 +35,7 @@ export const routes: Routes = [
   // HARNESS: CopilotKit is providedIn root and reads only root providers, so a route-scoped provideCopilotKit
   // (the page's own src/app/app.config.ts) was ignored. A route-level CopilotKit instance makes it take effect.
   { path: 'a2ui/demo', providers: [...a2uiConfig.providers, CopilotKit], loadComponent: () => import('./pages/demos-genui').then((m) => m.A2uiPageDemo) },
-  { path: 'mcp-apps/demo', providers: [...mcpAppsConfig.providers, CopilotKit], // HARNESS: route-level CopilotKit, as for a2ui/demo
+  { path: 'mcp-apps/demo', providers: [...mcpAppsConfig.providers, CopilotKit, CopilotkitAgentFactory], // HARNESS: route-level CopilotKit, as for a2ui/demo; the chat gets its agent from CopilotkitAgentFactory (root too)
     loadComponent: () => import('./pages/demos-genui').then((m) => m.McpAppsDemo) },
   { path: 'open-generative-ui/demo', providers: [...openGenUiConfig.providers, CopilotKit], // HARNESS: route-level CopilotKit, as for a2ui/demo
     loadComponent: () => import('./pages/demos-genui').then((m) => m.OpenGenerativeUiDemo) },
@@ -56,6 +56,8 @@ export const routes: Routes = [
   },
   {
     path: 'shared-state/demo',
+    // HARNESS: the runtime whose agent reads the state (agents/page-agents.ts)
+    providers: [provideCopilotKit({ runtimeUrl: 'http://localhost:8660/shared-state/api/copilotkit' }), CopilotKit, CopilotkitAgentFactory],
     loadComponent: () => import('./pages/demos').then((m) => m.SharedStateDemo),
   },
 

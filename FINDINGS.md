@@ -13,10 +13,10 @@ None recorded (no probing).
 ## Minor notes
 
 - **#1 Sub-Agents** ([page](https://docs.copilotkit.ai/angular/google-adk-js/multi-agent/subagents)): the page opens with a "Not available for ADK JS yet" banner, puts the ADK JS supervisor in a Next.js route file (`app/api/copilotkit/[[...slug]]/route.ts`) and shows React's `useAgent` (`app/delegation-log.tsx`) on an Angular page. HARNESS: the agent code is kept verbatim in `frontend/agents/subagents-agent.ts` and registered as `subagents` in `server.ts`.
-- **#2 Shared State** ([page](https://docs.copilotkit.ai/angular/google-adk-js/shared-state)): no ADK-side code; the agent that answers "high" and the priority state are never shown.
+- **#2 Shared State** ([page](https://docs.copilotkit.ai/angular/google-adk-js/shared-state)): no ADK-side code; the agent that answers "high" and the priority state are never shown. The quickstart agent never sees the state. ADDED: an agent whose instruction reads it (`frontend/agents/page-agents.ts`).
 - **#3 Pausing the Agent for Input** ([page](https://docs.copilotkit.ai/angular/google-adk-js/human-in-the-loop/useInterrupt)): no ADK-side code emits the interrupt the page waits for.
 - Quickstart: prerequisites ask for an OpenAI key, the backend step uses Gemini (`GOOGLE_API_KEY`); runtime port 8200 overridden with `PORT=8660` (HARNESS).
 - Voice: the "Voice backend setup" (transcription) is a Next.js route from the generic page; ported to `server.ts` under `/voice`, needs an OpenAI key (`OPENAI_API_KEY`).
 - Tool Call Rendering: the `registerFrontendTool` handler fetches `/api/weather`, which the page never defines. ADDED: a fixed-text `/api/weather` in `server.ts`, proxied from ng serve (`proxy.conf.json`).
-- MCP Apps: the page shows only `provideMCPApps()` and never configures an MCP server on the runtime. ADDED: `mcpApps.servers` (Excalidraw, `https://mcp.excalidraw.com/mcp`) in `server.ts`.
+- MCP Apps: the page shows only `provideMCPApps()` and never configures an MCP server on the runtime. ADDED: `mcpApps.servers` (Excalidraw, `https://mcp.excalidraw.com/mcp`) in `server.ts`, and an agent with a drawing prompt (`frontend/agents/page-agents.ts`). Excalidraw's server sometimes hangs (1 of 12 direct calls on 2026-12-23): the call then times out after 60 s and no app appears; run it again.
 - Open Generative UI: the page shows only the browser's `openGenerativeUI` config; the runtime option `openGenerativeUI` that applies the middleware is never shown. ADDED in `server.ts`.

@@ -214,8 +214,8 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/mcp-apps/app.config.ts',
     startLine: 1,
     endLine: 14,
-    extraTabs: [RUNTIME],
-    prompt: 'Open an interactive app from your MCP server for me.',
+    extraTabs: [{ filePath: 'frontend/server.ts', startLine: 106, endLine: 127 }, { filePath: 'frontend/agents/page-agents.ts', startLine: 17, endLine: 40 }],
+    prompt: 'Use Excalidraw to draw a simple flowchart with three steps.',
     waitAfterPromptMs: 3000,
   },
   {
@@ -241,7 +241,7 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/shared-state/workspace.component.ts',
     startLine: 1,
     endLine: 48,
-    extraTabs: [{ filePath: 'frontend/src/app/features/shared-state/shared-state-chat.component.ts', startLine: 1, endLine: 29 }, AGENT],
+    extraTabs: [{ filePath: 'frontend/src/app/features/shared-state/shared-state-chat.component.ts', startLine: 1, endLine: 29 }, { filePath: 'frontend/agents/page-agents.ts', startLine: 1, endLine: 16 }],
     prompt: 'What is the priority set to right now?',
   },
   {

@@ -8,7 +8,7 @@ import { provideMCPApps } from "@copilotkit/angular/mcp-apps";
 
 export const appConfig: ApplicationConfig = {
   providers: [
-    provideCopilotKit({ runtimeUrl: "http://localhost:8660/api/copilotkit" }), // HARNESS: doc says "/api/copilotkit" (relative, ng serve has no proxy); runtime on 8660
+    provideCopilotKit({ runtimeUrl: "http://localhost:8660/mcp-apps/api/copilotkit" }), // HARNESS: doc says "/api/copilotkit"; the runtime with a drawing agent is in server.ts
     provideMCPApps(),
   ],
 };

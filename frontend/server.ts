@@ -12,6 +12,7 @@ import { createCopilotNodeListener } from "@copilotkit/runtime/v2/node";
 import { Agent, InMemorySessionService } from "@google/adk";
 import { createTranscriptionService } from "./lib/transcription-service"; // CHANGED: doc path src/lib/transcription-service.ts (generic /voice page); kept outside the Angular src tree
 import { subagentsAgent } from "./agents/subagents-agent"; // ADDED: Sub-agents page's supervisor agent
+import { createMcpAppsAgent, createSharedStateAgent } from "./agents/page-agents"; // ADDED: MCP Apps and Shared State pages
 
 try { process.loadEnvFile(".env"); } catch {} // HARNESS: local GOOGLE_API_KEY file (gitignored); CI passes the env var
 
@@ -101,7 +102,35 @@ const voiceListener = createCopilotNodeListener({
   cors: true,
 });
 
+// ADDED: MCP Apps and Shared State runtimes, each with its page's own agent (agents/page-agents.ts).
+const pageListeners = Object.entries({
+  "/mcp-apps/": new CopilotRuntime({
+    agents: { default: adk(createMcpAppsAgent(agent.model), "mcp_apps") },
+    mcpApps: {
+      servers: [
+        {
+          type: "http",
+          url: process.env["MCP_SERVER_URL"] ?? "https://mcp.excalidraw.com/mcp",
+          serverId: "excalidraw",
+        },
+      ],
+    },
+  }),
+  "/shared-state/": new CopilotRuntime({
+    agents: { default: adk(createSharedStateAgent(agent.model), "shared_state") },
+  }),
+}).map(([prefix, runtime]) => ({
+  prefix,
+  listener: createCopilotNodeListener({ runtime, basePath: "/api/copilotkit", cors: true }),
+}));
+
 createServer((req, res) => {
+  const page = pageListeners.find(({ prefix }) => req.url?.startsWith(prefix));
+  if (page) {
+    req.url = req.url!.slice(page.prefix.length - 1);
+    page.listener(req, res);
+    return;
+  }
   if (threadsListener && req.url?.startsWith("/threads/")) {
     req.url = req.url.slice("/threads".length);
     threadsListener(req, res);

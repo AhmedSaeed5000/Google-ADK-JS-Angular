@@ -1,7 +1,6 @@
 /**
  * MCP Apps demo: a plain chat under the page's provider (mcp-apps/app.config.ts, route providers).
- * The page gives no MCP server, no runtime `mcpApps` config and no agent change, so nothing here
- * can return an app resource.
+ * The page gives no MCP server and no runtime `mcpApps` config; both are ADDED in frontend/server.ts.
  * https://docs.copilotkit.ai/angular/google-adk-js/generative-ui/mcp-apps
  */
 import { Component } from '@angular/core';
